@@ -9,6 +9,8 @@ hires.” Do not put DIE on the public site.
 
 Product site: [trydemigod.com](https://trydemigod.com)
 
+[![Daytona Startup Grid](assets/daytona-startup-grid.svg)](https://www.daytona.io/)
+
 ## What lives here
 
 - Role Mission OS (`demigod.role-mission-os/1`) — ATS + calendar + CRM on one hire object
